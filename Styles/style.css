@@ -1,0 +1,271 @@
+html {
+    overflow-y: scroll;
+
+}
+
+a {
+    text-decoration: none;
+}
+
+                                            /*Entire Header Section*/
+
+.headerBox{
+    display:block;
+
+    background-image: url("https://www.10wallpaper.com/wallpaper/1920x1080/1508/mountains_clouds_sky_scotland-Nature_HD_Wallpaper_1920x1080.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    height: 75vh;
+    width: 100%;
+}
+
+header {
+
+    background: linear-gradient(135deg, #254729, #27452b);
+    padding: 5px;
+    margin: 10px auto;
+
+    border-radius: 10px;
+    width: 800px;
+    display:flex;
+    height: 75px;
+    box-shadow: black 0 4px 30px;
+
+    justify-content: center;
+    align-items: center;
+
+    position: fixed;
+    z-index: 100;
+    left: calc(50% - 400px);
+}
+
+.LogoBox img {
+    display: inline;
+    height: 75px;
+    width: 75px;
+    margin-right: 250px
+}
+
+header button {
+    width: 90px;
+    height: 60px;
+    border: none;
+    border-radius: 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-left:20px;
+    transition:1s;
+
+    box-shadow: black 0 2px 10px;
+    background-color: #5ca759;
+}
+
+header button:hover {
+    transform: scale(1.1);
+}
+
+.profileButton{
+    height: 70px;
+    width: 70px;
+    border-radius: 100%;
+    margin-left: 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+}
+
+.profileImage{
+    height: 70px;
+    width: 70px;
+}
+
+
+
+.InspirationalCaption{
+
+    background: transparent;
+    align-content: center;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+    color: white;
+    text-shadow: black 0 4px 30px;
+
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.InspirationalText{
+    text-align: center;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-shadow: black 2px 2px 2px;
+    background-color: transparent;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+                                            /*End of Header Section*/
+
+body {
+    background: linear-gradient(135deg, #254729, #1a2e1c);
+    width: 100%;
+    margin: auto;
+    display: block;
+}
+
+
+.container {
+    min-height: 400px;
+    width: 100%;
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap:50px;
+
+    background: linear-gradient(135deg, #254729, #1a2e1c);
+
+
+
+}
+
+.textContainer, .assuranceContainer, .reviewContainer {
+    width: 400px;
+    height: 400px;
+    text-align: center;
+    transition:0.5s;
+
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    background-color: #142d1b;
+    box-shadow: black 0 4px 30px;
+
+    padding: 10px;
+    border-radius: 10px;
+}
+
+#asImage {
+    padding-top: 10px;
+}
+
+.textContainer img, .assuranceContainer img {
+    width:100px;
+    height:100px;
+}
+
+.textContainer:hover, .assuranceContainer:hover, .reviewContainer:hover {
+    transform: translateY(-5px);
+    background: #145e28;
+    box-shadow: 0 0 100px #145e28;
+}
+
+                                    /*Start of Footer Section*/
+
+
+footer {
+    background-color: #031f06;
+
+    height: 150px;
+    width: 100%;
+    left: 0;
+    position:relative;
+    bottom: 0;
+    color: white;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+
+.leftSection {
+    padding-left: 100px;
+}
+
+.rightSection {
+    padding-right: 150px;
+    width: 80px;
+}
+
+.rightSection a{
+    text-decoration: none;
+    color: white;
+}
+
+.rightSection li{
+    list-style: none;
+}
+
+                                                /*Section 2*/
+
+.mainBox {
+    min-height: 600px;
+    width: 100%;
+    padding-top: 150px;
+    padding-bottom: 30px;
+
+    display: flex;
+    justify-content:center;
+
+    background: linear-gradient(135deg, #254729, #1a2e1c);
+
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.mainContentBox {
+    width: 90%;
+    min-height: 550px;
+    background: linear-gradient(210deg, transparent, grey);
+    box-shadow: black 0 4px 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 50px;
+    border-radius: 20px;
+
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.miscBox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+
+    background-color: antiquewhite;
+    border-radius: 10px;
+    box-shadow: black 0 4px 30px;
+    color: black;
+
+    width: 60%;
+    height: 600px;
+
+    padding: 20px;
+}
+
+
+

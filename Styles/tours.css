@@ -1,0 +1,117 @@
+
+.toursBox {
+    width: 600px;
+    height: 500px;
+    border-radius: 20px;
+
+    box-shadow: black 0 4px 30px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    position: relative;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.toursBoxInner {
+    background: linear-gradient(210deg, transparent, grey);
+    box-shadow: black 0 4px 30px;
+    border-radius: 15px;
+
+    padding: 10px;
+
+    height: 100px;
+    width: 70%;
+}
+
+.tourInfo {
+
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    width:100px;
+
+    padding: 10px;
+    border-radius: 15px;
+    text-align: right;
+
+    box-shadow: black 0 4px 30px;
+    background: linear-gradient(45deg, transparent, grey);
+}
+
+.tourTitle {
+    text-shadow: black 0 4px 30px;
+    align-self: flex-start;
+    padding-left: 30px;
+}
+
+.salesBox {
+    background: linear-gradient(120deg, transparent, grey);
+    width: 20%;
+    height: 100%;
+    border-radius: 15px;
+    justify-content: center;
+
+    display:flex;
+    align-items: center;
+    flex-direction: column;
+
+    box-shadow: black 0 4px 30px;
+}
+
+
+.salesBox button{
+    width: 90%;
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    background-color: #145e28;
+    color: white;
+    cursor: pointer;
+
+    transition:all 1s;
+}
+
+.salesBox button:hover{
+    background-color: #2BA24C;
+}
+
+.salesBox button span{
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    transition: 1s;
+}
+
+.salesBox button span:after{
+    content: '\00bb';
+    position: absolute;
+    opacity: 0;
+    top: 0;
+    right: -20px;
+    transition: 0.5s;
+}
+
+.salesBox button:hover span{
+    padding-right:25px;
+}
+
+.salesBox button:hover span:after{
+    opacity: 1;
+    right: 0;
+}
+
+.tourBottomSection {
+    width: 95%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+
+

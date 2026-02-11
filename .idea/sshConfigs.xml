@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SshConfigs">
+    <configs>
+      <sshConfig authType="PASSWORD" host="cafe.cis.strath.ac.uk" id="afba3060-0dbe-4355-8443-7e568d96a5ce" port="22" customName="devweb2025ssh" nameFormat="CUSTOM" username="pjb23142" useOpenSSHConfig="true">
+        <option name="customName" value="devweb2025ssh" />
+      </sshConfig>
+    </configs>
+  </component>
+</project>
